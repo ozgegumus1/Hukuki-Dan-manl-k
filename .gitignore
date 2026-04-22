@@ -13,8 +13,7 @@ dist/
 dist-ssr/
 *.local
 
-# --- KRİTİK EKLEME: Environment Variables ---
-# Bu satırlar gizli anahtarlarının internete sızmasını engeller
+
 .env
 .env.development
 .env.production
